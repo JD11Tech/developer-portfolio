@@ -71,7 +71,7 @@ nav a.active{
 }
 @media (max-width: 760px) {
   nav {
-    flex-direction: column;`
+    flex-direction: column;
   }
 }
 
@@ -98,5 +98,13 @@ nav a.active{
 
 .project-card a:hover{
   background-color: #0ea5e9;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
